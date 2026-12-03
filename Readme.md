@@ -33,6 +33,14 @@ Compatibility with other versions is not guaranteed.
 - AutosaveSpeedFix: Preserves the target simulation speed setting when auto-reloading after an autosave.
 - LinuxOpenFoldersFix: Allows linux users to use the "open folder" buttons for savegames, bibites, and scenarios.
 
+### Requests
+
+If there's a specific bug you'd like to see addressed, either in The Bibites itself or in this modpack, feel free to open a well-described [issue](https://github.com/DrBwaa/BibiteFixes/issues/new) on github. 
+
+This is a volunteer effort, and I make no promises to address any issues in a timely manner, or ever. 
+
+See the [CONTRIBUTING](https://github.com/DrBwaa/BibiteFixes/blob/main/docs/CONTRIBUTING.md) guidelines if you have a mod or fix you'd like to add to this modpack.
+
 ## Attributions
 
 See [ATTRIBUTIONS.md](https://github.com/DrBwaa/BibiteFixes/blob/main/docs/ATTRIBUTIONS.md)
