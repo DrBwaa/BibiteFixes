@@ -14,7 +14,14 @@ using UnityEngine;
 namespace BibiteFixes {
     [HarmonyPatch(typeof(Pherosense), nameof(Pherosense.PherosenseAround))]
     public static class PherosenseTick {
-        // TODO: Log configuration options
+        
+        [HarmonyPrepare]
+        static bool Prepare() {
+            string staticTimerStr = Plugin.Instance.Settings.UseStaticPheroSenseTimer ? $"{Plugin.Instance.Settings.PheroTimerOverrideSeconds}s" : "disabled";
+            Plugin.Log.LogInfo($"[PherosenseTick] Timer Override: {staticTimerStr}");
+
+            return true;
+        }
         
         private static readonly AccessTools.FieldRef<Pherosense, float> ProgressRef = AccessTools.FieldRefAccess<Pherosense, float>("progress");
 
