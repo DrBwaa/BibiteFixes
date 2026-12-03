@@ -1,8 +1,8 @@
 ## Contributing
 
-If there's a specific bug you'd like to see addressed, either in The Bibites itself or in this modpack, feel free to open a well-described issue on github. 
+This modpack is a community effort. Good-faith contributions are entirely welcome.
 
-This is a volunteer effort, and I make no promises to address any issues in a timely manner, or ever.
+If you'd like to help but you don't know what to work on, take a look at the open [GitHub Issues](https://github.com/DrBwaa/BibiteFixes/issues).
 
 ### Developing BibiteFixes
 
